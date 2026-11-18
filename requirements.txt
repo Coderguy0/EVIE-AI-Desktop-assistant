@@ -1,0 +1,20 @@
+# core
+opencv-python
+mediapipe          # keep whatever version already works for you (legacy mp.solutions API is used)
+pyautogui
+SpeechRecognition
+PyAudio
+pyttsx3
+requests
+keyring            # stores API keys in the OS keychain
+psutil             # hardware detection for the local-model recommendation
+
+# Windows volume control
+pycaw; sys_platform == "win32"
+comtypes; sys_platform == "win32"
+
+# optional: offline speech recognition (pick "Offline" in the setup wizard)
+vosk
+
+# optional: jump straight to the top YouTube result (needs a YouTube API key)
+# google-api-python-client
