@@ -1,6 +1,6 @@
 # EVIE - hands-free desktop assistant
 
-## Run
+## How to run
     pip install -r requirements.txt
     python -m evie                  # first launch opens the setup wizard, then voice mode
     python -m evie --setup          # re-run the wizard any time
