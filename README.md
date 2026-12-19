@@ -11,7 +11,7 @@
 Config lives in `~/.evie/config.json`. API keys are NOT in it - they go in the OS keychain
 (or a GEMINI_API_KEY / OPENAI_API_KEY / ANTHROPIC_API_KEY environment variable).
 
-## The status orb
+## The status orb thing
 A small always-on-top circle (drag it anywhere; it remembers where).
 - grey, calm ........ standby: waiting for your wake phrase
 - blue, pulsing ..... listening: it moves with your real voice level
